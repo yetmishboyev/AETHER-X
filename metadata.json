@@ -1,0 +1,5 @@
+{
+  "name": "Cosmic Hand Controller",
+  "description": "Control a field of stars with hand gestures using your webcam and MediaPipe hand tracking.",
+  "requestFramePermissions": ["camera"]
+}
